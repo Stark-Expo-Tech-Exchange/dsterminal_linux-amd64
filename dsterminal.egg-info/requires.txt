@@ -13,7 +13,7 @@ markdown-it-py==3.0.0
 mdurl==0.1.2
 netifaces==0.11.0
 packaging==25.0
-pillow==12.1.0
+pillow==13.0.0
 pipreqs==0.4.13
 prompt_toolkit==3.0.51
 psutil==7.0.0
